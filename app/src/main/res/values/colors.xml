@@ -1,0 +1,13 @@
+<resources>
+    <color name="navy_dark">#071427</color>
+    <color name="navy_mid">#0D2442</color>
+    <color name="panel_dark">#142947</color>
+    <color name="panel_darker">#0C1C34</color>
+    <color name="cyan_accent">#15C6FF</color>
+    <color name="cyan_accent_2">#2D7DFF</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="text_muted">#A9C1DE</color>
+    <color name="connected_green">#2BD96B</color>
+    <color name="disconnected_red">#FF5B61</color>
+    <color name="connecting_cyan">#15C6FF</color>
+</resources>
